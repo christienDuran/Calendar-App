@@ -1,3 +1,2 @@
-# CompSci-3-Project
-Our computer science three project
-The Extreme Calendar
+# Calendar App
+Calendar app created in Java
